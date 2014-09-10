@@ -14,8 +14,8 @@
 * /profile/:id **PUT** _authrequired_
 * /profile/poster/:id **GET**
 * /profile/activity/:id **GET**
-* /profile/follow **POST** `{follower :id follower user,following : id following user} _authrequired_
-* /profile/unfollow **POST** `{follower :id follower user,following : id following user} _authrequired_
+* /profile/follow **POST** `{follower :id follower user,following : id following user}` _authrequired_
+* /profile/unfollow **POST** `{follower :id follower user,following : id following user}` _authrequired_
 * /profile/password **POST** _authrequired_
 
 ## Challenges
