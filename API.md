@@ -38,3 +38,31 @@
 * /chat **DELETE** -authrequired-
 
 ## Projects
+
+/projects' **GET**
+/projects' **POST** -authrequired-
+
+/projects/:id **PUT** -authrequired-
+/projects/:id **DELETE** -authrequired-
+
+/project/follow **POST** -authrequired-
+/project/unfollow **POST** -authrequired-
+
+/projects/challenge/:challenge **GET**
+/projects/tag/:tag **GET**
+
+/project/urls/:id **GET**
+/project/files/:id **GET**
+
+/project/team/apply **POST** -authrequired-
+/project/team/apply **GET** -authrequired-
+
+/project/apply/:id **PUT** -authrequired-
+
+/project/add/:id **PUT** -authrequired-
+/project/ban/:id **PUT** -authrequired-
+    
+
+
+
+
