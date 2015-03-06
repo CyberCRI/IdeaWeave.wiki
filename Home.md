@@ -1,1 +1,1 @@
-Welcome to the IdeaStorm wiki!
+Welcome to the IdeaWeave wiki!
